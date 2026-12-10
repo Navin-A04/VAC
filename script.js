@@ -199,3 +199,9 @@ function displayRegistrations() {
 
 displayEvents(events);
 displayRegistrations();
+function clearSearch() {
+    document.getElementById("search").value = "";
+    document.getElementById("category").value = "All";
+
+    displayEvents(events);
+}
