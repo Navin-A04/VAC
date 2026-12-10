@@ -164,3 +164,42 @@ footer {
         padding: 20px;
     }
 }
+/* Updated Navigation */
+
+nav a {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #4059ae;
+    color: #ffffff;
+}
+
+/* Updated Event Cards */
+
+.event-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #bbb;
+}
+
+/* About Section */
+
+.about {
+    background: #e5ecff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+    font-size: 16px;
+}
